@@ -1,0 +1,6 @@
+{
+  "name": "NomadSync",
+  "description": "Powerful collaborative group travel coordinator with real-time sync simulation, smart shared ledger, and offline support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
